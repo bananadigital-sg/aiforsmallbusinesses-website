@@ -439,6 +439,7 @@ footer {
 - Put everything in its own folder with its own Python virtual environment (for example `%USERPROFILE%\.claude\voice\`).
 - Add a **Stop hook** to `~/.claude/settings.json`. The hook reads `last_assistant_message` from the JSON on stdin (fall back to the last assistant text in `transcript_path`), keeps only the **first paragraph**, strips markdown, links and URLs, caps it at about 1,000 characters (cut at the last full sentence), and hands it to the robot. Only speak when `CLAUDE_CODE_ENTRYPOINT` is `claude-vscode`, so headless and scheduled runs stay silent. A file called `muted` in the folder should switch the voice off.
 - From then on, write the first paragraph of every reply as natural spoken language: the actual answer, no code, no file paths.
+- When a reply includes a list, introduce it with a complete sentence such as "You can do the following:", never a cut-off fragment like "You can:". It reads better, and it sounds right when spoken.
 
 *Robot app (one Python script that stays running)*
 - Keep the Kokoro model loaded in memory so replies start in about a second. Split the text into sentences and start playing the first sentence while the rest are still being generated.
