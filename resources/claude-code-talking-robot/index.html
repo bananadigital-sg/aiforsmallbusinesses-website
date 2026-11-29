@@ -46,7 +46,7 @@
     { "@type": "HowToStep", "name": "Open Claude Code in VS Code", "text": "Open VS Code on your Windows PC and start a new Claude Code conversation in the Claude Code panel." },
     { "@type": "HowToStep", "name": "Paste the prompt", "text": "Copy the prompt from this page, paste it into Claude Code and send it." },
     { "@type": "HowToStep", "name": "Approve the installs and pick a voice", "text": "Claude Code asks before installing anything. Say yes, listen to the voice samples it plays and pick the one you like." },
-    { "@type": "HowToStep", "name": "Let it test each stage", "text": "Claude Code builds the voice first, then the robot, then tap-to-talk, and shows you proof that each part works before moving on." },
+    { "@type": "HowToStep", "name": "Let it test each stage", "text": "Claude Code builds the voice first, then the robot, then tap-to-talk, then hands-free, and shows you proof that each part works before moving on." },
     { "@type": "HowToStep", "name": "Start talking", "text": "Tap the robot to talk to Claude, tap again to send. When Claude replies, the robot reads the answer out loud." }
   ]
 }
@@ -57,6 +57,7 @@
   "@type": "FAQPage",
   "mainEntity": [
     { "@type": "Question", "name": "Does it cost anything?", "acceptedAnswer": { "@type": "Answer", "text": "No. The voice (Kokoro) and the speech-to-text (Whisper) are free and run on your own computer. You only need the Claude plan you already use for Claude Code." } },
+    { "@type": "Question", "name": "Do I need a dictation app like Wispr Flow?", "acceptedAnswer": { "@type": "Answer", "text": "No. The prompt builds its own free speech-to-text (Whisper) into the robot, so tap-to-talk and hands-free both work with nothing else installed. If you already use a dictation app for typing, it can keep running alongside. The robot doesn't use it." } },
     { "@type": "Question", "name": "Does it work on a Mac?", "acceptedAnswer": { "@type": "Answer", "text": "The prompt is written and tested for Windows. Kokoro itself runs on a Mac, but the robot window and the typing into VS Code use Windows-only features, so a Mac needs a different version of the prompt." } },
     { "@type": "Question", "name": "Is my data private?", "acceptedAnswer": { "@type": "Answer", "text": "The voice and the speech-to-text both run on your own computer, so Claude's replies are never sent to a voice company and your recordings never leave your PC. Your messages to Claude still go to Anthropic, exactly as they do when you type." } },
     { "@type": "Question", "name": "Can I change the voice?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Kokoro comes with dozens of voices. Ask Claude Code to play you samples and switch to the one you like." } },
@@ -360,7 +361,7 @@ footer {
 
 <div class="article-body">
   <p>If you already talk to Claude Code instead of typing, you know the catch: it only ever writes back. Every reply means stopping what you're doing to read the screen.</p>
-  <p>This setup fixes that. When Claude finishes a task, a small robot pops up on your screen and reads the answer out loud. You can get up, make a coffee or work on something else, and still hear exactly what got done. And when you want to say something, you tap the robot, talk, and tap again to send.</p>
+  <p>This setup fixes that. When Claude finishes a task, a small robot pops up on your screen and reads the answer out loud. You can get up, make a coffee or work on something else, and still hear exactly what got done. And when you want to say something, you tap the robot, talk, and tap again to send. Or switch on hands-free and just say "Hey Claude" from across the room.</p>
 
   <h2>What you get</h2>
   <div class="control-grid">
@@ -368,6 +369,7 @@ footer {
     <div class="control-card"><strong>A robot on your screen</strong><span>It floats over every window, bounces while Claude talks and blinks while it waits.</span></div>
     <div class="control-card"><strong>Tap to pause</strong><span>Tap while Claude is talking to pause it. Tap again to carry on.</span></div>
     <div class="control-card"><strong>Tap to talk</strong><span>Tap when it's quiet, say your message, tap again. It goes straight into Claude Code.</span></div>
+    <div class="control-card"><strong>Hands-free</strong><span>Switch it on, then say "Hey Claude", your message, and "send". No tapping, no typing.</span></div>
   </div>
 
   <div class="callout">
@@ -409,7 +411,7 @@ footer {
       <div class="step-num">4</div>
       <div class="step-content">
         <h3>Let it build and test each stage</h3>
-        <p>The voice comes first, then the robot, then tap-to-talk. Claude shows you proof that each part works before moving on.</p>
+        <p>The voice comes first, then the robot, then tap-to-talk, then hands-free. Claude shows you proof that each part works before moving on.</p>
       </div>
     </div>
     <div class="step-item">
@@ -431,6 +433,7 @@ footer {
 1. **Claude talks back.** Every time you finish a reply in the Claude Code panel in VS Code, the start of your reply is read out loud with a free, natural-sounding voice that runs entirely on my computer. No paid voice service and no API key.
 2. **A little robot on my screen.** A cute pixel-art robot (a small orange block with two eyes, little arms and four legs) floats on top of all my windows in the bottom-right corner. It bounces in time with your voice while you talk and blinks now and then.
 3. **Tap the robot to control you.** While you're talking: tap to pause, tap again to resume, or tap a small red ✕ on the robot to stop talking completely. While you're quiet: tap to start listening, I talk, I tap again, and my words get typed into the Claude Code chat box and sent.
+4. **Hands-free.** When I switch it on, I can just say "Hey Claude", talk, and finish with "send", from across the room. Saying "cancel" at the end throws it away.
 
 **How to build it (decisions already made, please follow them)**
 
@@ -445,11 +448,11 @@ footer {
 - Keep the Kokoro model loaded in memory so replies start in about a second. Split the text into sentences and start playing the first sentence while the rest are still being generated.
 - Play audio through a `sounddevice` output stream fed from a queue, so pause and resume are instant. Measure the loudness of each audio block and use it to drive the bounce.
 - Window: `tkinter`, borderless (`overrideredirect`), always on top, with a transparent colour key so only the robot shows. Draw the robot on a canvas from rectangles on a grid, with a white sticker outline. Redraw only when something changes.
-- Faces: happy `&gt; &lt;` eyes while talking, closed eyes when paused, open square eyes when idle, big eyes plus a blinking red dot when listening, and eyes looking up while waiting for my words.
+- Faces: happy `&gt; &lt;` eyes while talking, closed eyes when paused, open square eyes when idle, big eyes plus a blinking red dot when listening, and eyes looking up while waiting for my words. A small green dot on the head while hands-free is on.
 - Listen on a local socket (127.0.0.1 only) for JSON commands such as `say`, `stop` and `toggle`. The hook sends text there, and starts the robot first if it isn't running.
 - Dragging moves the robot, but keep it inside the screen's work area so it can't get lost behind the taskbar. Only treat a click as a tap if the mouse barely moved.
 - While you're talking or paused, show a small red ✕ at the robot's top-right corner. Tapping the ✕ stops the reply completely; tapping anywhere else on the robot pauses or resumes.
-- Right-click menu: Stop talking, Cancel recording, Replay last answer, Minimize to taskbar, Hide until you next talk, Quit.
+- Right-click menu: Hands-free on/off, Stop talking, Cancel recording, Replay last answer, Minimize to taskbar, Hide until you next talk, Quit.
 - Minimize to taskbar: a borderless window can't sit in the taskbar, so switch borders on, `iconify()`, and switch them off again when the window is restored (catch the `&lt;Map&gt;` event). Give it its own taskbar icon (a tiny pixel copy of the robot) and call `SetCurrentProcessExplicitAppUserModelID` so it doesn't group under Python.
 - Add a Startup-folder shortcut and a Start Menu shortcut ("Claude Robot") that run it with `pythonw.exe`, so there's no console window.
 - Give both shortcuts the robot's own icon: save a multi-size `.ico` (16 to 256 px, transparent background) drawn from the same pixel robot, and set it as each shortcut's icon, so searching "Claude Robot" in the Windows Start menu shows the little robot instead of the Python logo.
@@ -462,6 +465,19 @@ footer {
 - To send: find the VS Code window (title ends with "Visual Studio Code"), bring it to the front (use the `AttachThreadInput` trick so Windows allows it), put the cursor in the Claude chat box, paste the text from the clipboard, press Enter, then put my old clipboard back.
   - To focus the chat box, add a keybinding to VS Code's `keybindings.json`: `{ "key": "ctrl+alt+shift+f9", "command": "claude-vscode.focus" }`, and have the robot press it. Don't use Ctrl+Esc, because it toggles focus away when the box is already focused.
   - Remember which app I was in before I tapped, and switch back to it straight after sending, so VS Code only flashes up for about a second.
+
+*Hands-free ("Hey Claude")*
+- Add a hands-free mode I can switch on and off from the right-click menu ("Hands-free: say "Hey Claude""). It's off by default, and remembers my choice across restarts. While it's on, show a small green dot on the robot's head.
+- While it's on, keep a microphone stream open (16 kHz, 30 ms blocks). Split speech into stretches with a simple loudness gate (a noise floor that falls fast and rises slowly; a stretch ends after 0.8 seconds of quiet).
+- Use the same faster-whisper model as tap-to-talk, with no extra wake-word library. Transcribe only the first 3 seconds of each stretch (`beam_size=1`) and look for "Hey Claude", allowing for Whisper's spellings (claude, claud, clod, cloud). If it isn't there, drop that audio straight away.
+- After "Hey Claude": beep, switch to the listening face, pause your voice, and keep collecting audio. After each stretch, transcribe its last few seconds:
+  - Last word "send" (a lone "send" is often heard as "sand", so accept both): transcribe the whole message, remove "Hey Claude" from the start and "send" from the end, and send it exactly like tap-to-talk.
+  - Last word "cancel" (or "cancel that", "cancel it"): wait for 3 seconds of quiet. If I start talking again within 3 seconds, ignore the cancel and carry on. Otherwise throw the message away with a low beep.
+  - No "send" within 2 minutes: throw it away.
+- A tap on the robot while hands-free is listening sends straight away. The red ✕ throws it away.
+- Don't listen for "Hey Claude" while you're talking (or for about half a second after), so you can't wake yourself up.
+- Never write the audio or the transcript to disk. The log holds events and character counts only.
+- Test it before telling me it's ready: make test phrases with the Kokoro voice ("Hey Claude, what's on my list today? Send.", a sentence with no "Hey Claude", one ending in "cancel", and one that says "cancel" and then keeps talking) and feed them through the hands-free code.
 
 **Testing**
 - After each stage, show me proof that it works, such as a log line, the measured time to first sound, or a check of the window's position and size. Keep a small log file with timings and errors.
@@ -478,13 +494,18 @@ The voice and the speech-to-text both run on my computer. My messages to Claude 
     <div class="control-card"><strong>Tap while it's quiet</strong><span>It listens (big eyes, red light). Tap again to send.</span></div>
     <div class="control-card"><strong>Red ✕ while it talks</strong><span>Stops the reply completely. Tap anywhere else to just pause.</span></div>
     <div class="control-card"><strong>Red ✕ while listening</strong><span>Throws the recording away. Nothing is sent.</span></div>
-    <div class="control-card"><strong>Right-click</strong><span>Stop talking, replay the last answer, minimize to the taskbar, hide, or quit.</span></div>
+    <div class="control-card"><strong>"Hey Claude" … "send"</strong><span>With hands-free on (green dot), say "Hey Claude", talk, and end with "send". Pauses are fine.</span></div>
+    <div class="control-card"><strong>"Cancel"</strong><span>End with "cancel" and stay quiet for 3 seconds: the message is thrown away. Keep talking and it carries on.</span></div>
+    <div class="control-card"><strong>Right-click</strong><span>Hands-free on/off, stop talking, replay the last answer, minimize to the taskbar, hide, or quit.</span></div>
     <div class="control-card"><strong>Drag</strong><span>Move the robot anywhere on your screen.</span></div>
     <div class="control-card"><strong>Lost it?</strong><span>Windows key, type "Claude Robot", press Enter.</span></div>
   </div>
 
   <div class="callout">
     <p><strong>Recording a video of it?</strong> Wear headphones. Otherwise your microphone picks up Claude's voice from your speakers, and the recording ends up with an echo.</p>
+  </div>
+  <div class="callout">
+    <p><strong>In a meeting?</strong> Switch hands-free off from the right-click menu first, so nobody on the call can wake it by saying "Claude". Tap-to-talk still works while it's off.</p>
   </div>
 
   <h2>Frequently asked questions</h2>
@@ -493,12 +514,16 @@ The voice and the speech-to-text both run on my computer. My messages to Claude 
     <p>No. The voice (Kokoro) and the speech-to-text (Whisper) are free and run on your own computer. You only need the Claude plan you already use for Claude Code.</p>
   </div>
   <div class="faq-item">
+    <h3>Do I need a dictation app like Wispr Flow?</h3>
+    <p>No. The prompt builds its own free speech-to-text (Whisper) into the robot, so tap-to-talk and hands-free both work with nothing else installed. If you already use a dictation app for typing, it can keep running alongside. The robot doesn't use it.</p>
+  </div>
+  <div class="faq-item">
     <h3>Does it work on a Mac?</h3>
     <p>The prompt is written and tested for Windows. Kokoro itself runs on a Mac, but the robot window and the typing into VS Code use Windows-only features, so a Mac needs a different version of the prompt.</p>
   </div>
   <div class="faq-item">
     <h3>Is my data private?</h3>
-    <p>The voice and the speech-to-text both run on your own computer, so Claude's replies are never sent to a voice company and your recordings never leave your PC. Your messages to Claude still go to Anthropic, exactly as they do when you type.</p>
+    <p>The voice and the speech-to-text both run on your own computer, so Claude's replies are never sent to a voice company and your recordings never leave your PC. With hands-free on, the microphone listens for "Hey Claude" on your computer only, and nothing you say is saved to disk. Your messages to Claude still go to Anthropic, exactly as they do when you type.</p>
   </div>
   <div class="faq-item">
     <h3>Can I change the voice?</h3>
