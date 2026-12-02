@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KTFH83CM3S"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KTFH83CM3S');</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude for Small Business: What It Costs and How to Get Started (2026 Guide)</title>
+<meta name="description" content="Claude for small business owners: plans and prices, a five-step setup, five jobs to hand it first with copy-and-paste prompts, and the privacy settings to check before you paste in real information.">
+<link rel="canonical" href="https://smallbizgrowth.ai/resources/claude-for-small-business/">
+<meta property="og:title" content="Claude for Small Business: What It Costs and How to Get Started">
+<meta property="og:description" content="Plans and prices, a five-step setup and five jobs to hand Claude first, with prompts to copy.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Claude for Small Business: What It Costs and How to Get Started (2026 Guide)", "description": "Claude for small business owners: plans and prices, a five-step setup, five jobs to hand it first with copy-and-paste prompts, and the privacy settings to check before you paste in real information.", "url": "https://smallbizgrowth.ai/resources/claude-for-small-business/", "datePublished": "2026-12-02", "author": {"@type": "Person", "name": "Hearty Dave"}, "publisher": {"@type": "Organization", "name": "Banana Digital"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "How to set up Claude for your small business", "description": "Claude for small business owners: plans and prices, a five-step setup, five jobs to hand it first with copy-and-paste prompts, and the privacy settings to check before you paste in real information.", "step": [{"@type": "HowToStep", "name": "Create your account", "text": "Go to claude.ai and sign up with an email address your business controls."}, {"@type": "HowToStep", "name": "Check your privacy settings", "text": "Open Settings, then Privacy, and switch off the setting that lets your chats improve Claude, if you don't want that."}, {"@type": "HowToStep", "name": "Create a Project called About my business", "text": "Add your services, prices, tone of voice and example replies so Claude knows your business in every chat."}, {"@type": "HowToStep", "name": "Connect one app", "text": "Click the plus button, hover over Connectors, choose Manage connectors and connect one app such as Google Drive."}, {"@type": "HowToStep", "name": "Give it three real jobs", "text": "Run three tasks from this week inside your Project, such as a customer reply, a week of social posts and a notes-to-checklist job."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Claude free for small business use?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, there is a free plan with limited usage that includes web search, file creation, memory, connectors and up to five Projects. Pro is $20 a month when you need more."}}, {"@type": "Question", "name": "How much does Claude cost for a team?", "acceptedAnswer": {"@type": "Answer", "text": "Team Standard seats are listed at $25 per seat per month, or $20 on annual billing, for teams of 2 to 150. Premium seats with more usage are $125 monthly or $100 annually."}}, {"@type": "Question", "name": "Is my business data safe in Claude?", "acceptedAnswer": {"@type": "Answer", "text": "On personal plans your chats can be used to improve Claude unless you opt out in Settings, then Privacy. Team and Enterprise plans have no model training by default. Either way, keep passwords, card numbers and private customer details out of your chats."}}, {"@type": "Question", "name": "What is a Claude Project?", "acceptedAnswer": {"@type": "Answer", "text": "A workspace with its own chats, documents and instructions, so Claude already knows your business when you start a conversation. Free accounts can create up to five."}}, {"@type": "Question", "name": "Do I need to know how to code?", "acceptedAnswer": {"@type": "Answer", "text": "No. You type requests in plain English. Claude Code is optional and for more advanced automation."}}]}</script>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { font-family:'Manrope',sans-serif; background:#FDFAF4; color:#3A2C20; line-height:1.6; }
+
+:root {
+  --gold:    #D4A55A;
+  --amber:   #C4835A;
+  --dark:    #3A2C20;
+  --muted:   #9A8870;
+  --light:   #EED8A4;
+  --bg:      #FDFAF4;
+  --bg-alt:  #F0E8D4;
+  --surface: #FFFFFF;
+}
+
+nav {
+  position:fixed; top:0; left:0; right:0; z-index:100;
+  background:var(--dark);
+  border-bottom:1px solid rgba(212,165,90,0.25);
+  padding:0 32px; height:64px;
+  display:flex; align-items:center; justify-content:space-between;
+}
+.nav-logo { display:flex; align-items:center; gap:12px; text-decoration:none; }
+.nav-logo svg { filter:drop-shadow(0 0 8px rgba(212,165,90,0.45)); }
+.nav-logo-text { font-size:14px; font-weight:700; color:var(--bg); }
+.nav-logo-sub  { font-size:11px; color:rgba(253,250,244,0.55); display:block; line-height:1; margin-top:1px; }
+.nav-links { display:flex; align-items:center; gap:28px; }
+.nav-links a { font-size:13px; font-weight:600; color:var(--bg); text-decoration:none; transition:color 0.2s; }
+.nav-links a:hover { color:var(--gold); }
+.nav-links a.nav-cta {
+  padding:9px 22px; background:var(--gold); color:var(--dark);
+  border-radius:100px; font-size:13px; font-weight:700;
+  text-decoration:none; transition:background 0.2s;
+}
+.nav-links a.nav-cta:hover { background:var(--light); color:var(--dark); }
+@media(max-width:560px){
+  nav { padding:0 14px; }
+  .nav-logo { gap:8px; }
+  .nav-logo svg { width:24px; height:24px; }
+  .nav-logo-text { font-size:12px; line-height:1.2; display:block; }
+  .nav-logo-sub { display:none; }
+  .nav-links { gap:12px; }
+  .nav-links a { font-size:12px; }
+  .nav-links a.nav-cta { padding:8px 14px; font-size:12px; white-space:nowrap; }
+}
+
+.breadcrumb {
+  max-width:720px; margin:0 auto; padding:120px 24px 0;
+  font-size:12px; color:var(--muted);
+}
+.breadcrumb a { color:var(--muted); text-decoration:none; }
+.breadcrumb a:hover { color:var(--gold); }
+
+.article-header { max-width:720px; margin:0 auto; padding:24px 24px 40px; }
+.article-tags { display:flex; gap:8px; margin-bottom:16px; }
+.article-tag { font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--amber); }
+.article-tag.tool { color:var(--gold); }
+.article-header h1 {
+  font-size:clamp(28px,4.5vw,44px); font-weight:800; color:var(--dark);
+  line-height:1.15; letter-spacing:-0.5px; margin-bottom:16px;
+}
+.article-dek { font-size:17px; color:var(--muted); line-height:1.65; }
+
+.pdf-callout {
+  max-width:720px; margin:24px auto 0; padding:20px 24px;
+  background:var(--bg-alt); border:1px solid rgba(212,165,90,0.3); border-radius:16px;
+  display:flex; align-items:center; gap:18px; flex-wrap:wrap;
+}
+.pdf-callout-icon {
+  flex-shrink:0; width:40px; height:40px; border-radius:10px;
+  background:var(--gold); color:var(--surface);
+  display:flex; align-items:center; justify-content:center;
+}
+.pdf-callout-body { flex:1 1 240px; min-width:200px; }
+.pdf-callout-title { font-size:14px; font-weight:800; color:var(--dark); display:flex; align-items:center; gap:8px; margin-bottom:4px; }
+.pdf-callout-badge {
+  font-size:11px; font-weight:800; letter-spacing:0.5px; color:var(--surface);
+  background:var(--amber); padding:2px 8px; border-radius:100px;
+}
+.pdf-callout-sub { font-size:13px; color:var(--muted); margin:0; }
+.pdf-callout-actions { display:flex; gap:10px; flex-shrink:0; }
+.pdf-btn {
+  display:inline-flex; align-items:center; gap:7px; padding:10px 18px;
+  border-radius:100px; font-family:'Manrope',sans-serif; font-size:13px; font-weight:700;
+  cursor:pointer; border:none; transition:all 0.15s; white-space:nowrap;
+}
+.pdf-btn-download { background:var(--gold); color:var(--dark); }
+.pdf-btn-download:hover { background:#E8C070; }
+.pdf-btn-share { background:var(--surface); color:var(--dark); border:1.5px solid rgba(58,44,32,0.15); }
+.pdf-btn-share:hover { border-color:var(--gold); color:var(--amber); }
+.pdf-btn-share.copied { background:#7CB87C; color:#1a3a1a; border-color:transparent; }
+@media (max-width:520px) {
+  .pdf-callout { padding:18px; }
+  .pdf-callout-actions { width:100%; }
+  .pdf-btn { flex:1; justify-content:center; }
+}
+.print-footer { display:none; }
+
+@media print {
+  @page { size:A4; margin:18mm 18mm 24mm 18mm;
+    @bottom-left { content:'AI for Small Businesses  \00B7  smallbizgrowth.ai'; font-family:Manrope,sans-serif; font-size:9pt; font-weight:600; color:#9A8870; border-top:0.5pt solid #D9CFC0; vertical-align:middle; }
+    @bottom-right { content:'Page ' counter(page) '  \00B7  \00A9 2026 Banana Digital'; font-family:Manrope,sans-serif; font-size:9pt; color:#9A8870; border-top:0.5pt solid #D9CFC0; vertical-align:middle; }
+  }
+  nav, .breadcrumb, .pdf-callout, .article-cta, .related,
+  .copy-btn, footer { display:none !important; }
+  body { background:#fff; color:#2A1F16; }
+  a { color:inherit; text-decoration:none; }
+  .print-footer {
+    display:none !important; position:fixed; left:0; right:0; bottom:0;
+    background:#fff; padding:10px 0 0; margin:0;
+    border-top:1px solid rgba(154,136,112,0.35);
+  }
+  .print-footer-row { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  .print-footer-brand { display:flex; align-items:center; gap:8px; }
+  .print-footer-text { font-size:11px; font-weight:700; color:var(--muted); display:block; }
+  .print-footer-sub { font-size:11px; color:rgba(154,136,112,0.75); display:block; }
+  .print-footer-copy { font-size:11px; color:rgba(154,136,112,0.75); text-align:right; }
+  h2, h3, .article-eyebrow { break-after:avoid-page; page-break-after:avoid; }
+  .callout, .step-item, tr, .copy-block, .compare-table, .final-line, figure { break-inside:avoid-page; page-break-inside:avoid; }
+  .print-fresh-page { break-before:page; page-break-before:always; }
+  .article-body h2 { border-bottom:2px solid var(--gold); padding-bottom:8px; }
+  .step-num { background:var(--amber) !important; color:#fff !important; }
+  .callout { border:1px solid rgba(196,131,90,0.4) !important; background:#FBF3E3 !important; }
+  .copy-block { background:#fff !important; border:1px solid rgba(58,44,32,0.2) !important; }
+  .copy-block-label { color:var(--amber) !important; }
+  .copy-block pre { color:#2A1F16 !important; }
+  .compare-table th { background:var(--amber) !important; color:#fff !important; }
+  .compare-table td { background:#fff !important; }
+  .compare-table tr:nth-child(odd) td { background:#FBF3E3 !important; }
+}
+
+.article-body { max-width:720px; margin:0 auto; padding:0 24px 40px; }
+.article-body h2 { font-size:24px; font-weight:800; color:var(--dark); margin:44px 0 8px; letter-spacing:-0.3px; }
+.article-eyebrow { font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--gold); margin:44px 0 6px; }
+.article-eyebrow + h2 { margin-top:0; }
+.article-body h3 { font-size:17px; font-weight:700; color:var(--dark); margin:28px 0 10px; }
+.article-body p { font-size:15px; color:#4A3A2A; line-height:1.8; margin-bottom:16px; }
+.article-body ul, .article-body ol { margin:0 0 16px 22px; }
+.article-body li { font-size:15px; color:#4A3A2A; line-height:1.8; margin-bottom:8px; }
+.article-body a { color:var(--amber); font-weight:600; }
+
+.callout { background:var(--bg-alt); border:1px solid rgba(212,165,90,0.25); border-radius:12px; padding:20px 24px; margin:24px 0; }
+.callout p { margin-bottom:0; font-size:14px; }
+.callout p strong { color:var(--dark); }
+.callout p + p { margin-top:12px; }
+
+.compare-table { width:100%; border-collapse:collapse; margin:20px 0 8px; border-radius:12px; overflow:hidden; box-shadow:0 2px 10px rgba(58,44,32,0.06); }
+.compare-table th { background:var(--dark); color:var(--bg); font-size:12px; text-transform:uppercase; letter-spacing:1px; padding:12px 14px; text-align:left; }
+.compare-table td { padding:14px; font-size:14px; color:#4A3A2A; border-bottom:1px solid rgba(58,44,32,0.08); background:var(--surface); vertical-align:top; }
+.compare-table tr:nth-child(odd) td { background:var(--bg-alt); }
+.compare-table td:first-child { font-weight:700; color:var(--dark); }
+@media (max-width:600px) { .compare-table th, .compare-table td { padding:10px; font-size:13px; } }
+
+.copy-block { position:relative; background:var(--dark); border-radius:14px; padding:24px 24px 20px; margin:20px 0; }
+.copy-block-label { font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--gold); margin-bottom:12px; }
+.copy-block pre { white-space:pre-wrap; font-family:'Manrope',sans-serif; font-size:13.5px; line-height:1.75; color:rgba(253,250,244,0.9); }
+.copy-btn {
+  margin-top:16px; padding:9px 18px; background:var(--gold); color:var(--dark);
+  border:none; border-radius:100px; font-family:'Manrope',sans-serif;
+  font-size:12px; font-weight:800; cursor:pointer; transition:all 0.15s;
+}
+.copy-btn:hover { background:#E8C070; }
+.copy-btn.copied { background:#7CB87C; color:#1a3a1a; }
+
+.step-list { margin:24px 0; }
+.step-item { display:flex; gap:16px; margin-bottom:20px; align-items:flex-start; }
+.step-num {
+  flex-shrink:0; width:32px; height:32px; border-radius:50%; background:var(--dark); color:var(--bg);
+  display:flex; align-items:center; justify-content:center; font-size:13px; font-weight:800;
+}
+.step-content h3 { margin:0 0 4px; }
+.step-content p { margin-bottom:0; }
+
+.checklist-simple { list-style:none; margin:0 0 16px !important; }
+.checklist-simple li { display:flex; gap:10px; font-size:15px; color:#4A3A2A; margin-bottom:10px; }
+.checklist-simple li::before { content:'✓'; color:var(--gold); font-weight:800; flex-shrink:0; }
+.checklist-simple li span { flex:1; }
+
+.final-line { text-align:center; font-size:18px; font-weight:800; color:var(--dark); background:var(--light); border-radius:12px; padding:20px; margin:28px 0 0; }
+
+.hero-figure { max-width:1040px; margin:0 auto; padding:0 24px; }
+.hero-figure img { display:block; width:100%; height:auto; border-radius:18px; border:1px solid rgba(212,165,90,0.3); box-shadow:0 10px 36px rgba(58,44,32,0.14); }
+.hero-figure + .pdf-callout { margin-top:28px; }
+@media print { .hero-figure img { box-shadow:none; } }
+.article-figure { margin:24px 0; }
+.article-figure img { display:block; width:100%; height:auto; border-radius:14px; border:1px solid rgba(212,165,90,0.3); box-shadow:0 6px 24px rgba(58,44,32,0.10); }
+.article-figure figcaption { text-align:center; font-size:12px; color:var(--muted); margin-top:8px; }
+
+.checked-note { font-size:13px !important; color:var(--muted) !important; font-style:italic; margin-top:28px; }
+
+.article-cta { max-width:720px; margin:48px auto 0; padding:0 24px; }
+.article-cta-box { background:#2A1F16; border-radius:20px; padding:40px 32px; text-align:center; }
+.article-cta-box h2 { color:var(--bg); font-size:22px; font-weight:800; margin-bottom:10px; }
+.article-cta-box p { color:rgba(253,250,244,0.6); font-size:14px; margin-bottom:20px; }
+.btn-primary { padding:14px 32px; background:var(--gold); color:var(--dark); border-radius:100px; font-size:14px; font-weight:800; text-decoration:none; display:inline-block; transition:all 0.2s; }
+.btn-primary:hover { background:#E8C070; transform:translateY(-1px); }
+
+.related { max-width:720px; margin:56px auto 0; padding:32px 24px 0; border-top:1px solid rgba(58,44,32,0.1); }
+.related h2 { font-size:14px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:var(--muted); margin-bottom:16px; }
+.related a { display:block; font-size:15px; font-weight:700; color:var(--dark); text-decoration:none; margin-bottom:8px; }
+.related a:hover { color:var(--gold); }
+
+footer { background:var(--dark); padding:40px 24px; margin-top:64px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; }
+.footer-logo { display:flex; align-items:center; gap:10px; }
+.footer-logo-text { font-size:13px; font-weight:700; color:var(--bg); }
+.footer-logo-sub  { font-size:11px; color:rgba(253,250,244,0.4); display:block; margin-top:2px; }
+.footer-copy { font-size:11px; color:rgba(253,250,244,0.35); }
+.footer-links { display:flex; gap:20px; }
+.footer-links a { font-size:11px; color:rgba(253,250,244,0.45); text-decoration:none; transition:color 0.2s; }
+.footer-links a:hover { color:var(--gold); }
+
+.vs { display:flex; align-items:center; gap:16px; flex-wrap:wrap; margin-bottom:22px; }
+.vs-badge { display:flex; align-items:center; gap:10px; padding:10px 20px 10px 14px; border-radius:100px; background:var(--surface); border:1px solid rgba(212,165,90,0.35); font-size:16px; font-weight:800; color:var(--dark); box-shadow:0 2px 10px rgba(58,44,32,0.06); }
+.vs-badge svg { width:30px; height:30px; flex-shrink:0; }
+.vs-text { font-size:13px; font-weight:800; letter-spacing:2px; color:var(--muted); }
+.vs-note { font-size:11px; color:var(--muted); margin-top:10px; }
+</style>
+</head>
+<body>
+
+<div class="print-footer">
+  <div class="print-footer-row">
+    <div class="print-footer-brand">
+      <svg width="16" height="16" viewBox="0 0 100 100"><polygon points="50,10 60.6,39.4 90,50 60.6,60.6 50,90 39.4,60.6 10,50 39.4,39.4" fill="#C4835A"/></svg>
+      <div>
+        <span class="print-footer-text">AI for Small Businesses</span>
+        <span class="print-footer-sub">smallbizgrowth.ai/resources/claude-for-small-business/</span>
+      </div>
+    </div>
+    <span class="print-footer-copy">© 2026 Banana Digital</span>
+  </div>
+</div>
+
+<nav>
+  <a href="/" class="nav-logo">
+    <svg width="30" height="30" viewBox="0 0 100 100"><polygon points="50,10 60.6,39.4 90,50 60.6,60.6 50,90 39.4,60.6 10,50 39.4,39.4" fill="#D4A55A"/></svg>
+    <div>
+      <span class="nav-logo-text">AI for Small Businesses</span>
+      <span class="nav-logo-sub">by Banana Digital</span>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="/resources/">Resources</a>
+    <a href="https://link.bananadigital.co/widget/booking/UA18tOy6qNeAuB4NQ2tc" target="_blank" class="nav-cta">Book a Call</a>
+  </div>
+</nav>
+
+<div class="breadcrumb"><a href="/resources/">Resources</a> / Guide</div>
+
+<div class="article-header">
+  <div class="article-tags"><span class="article-tag">Guide</span><span class="article-tag tool">Claude</span></div>
+  <h1>Claude for Small Business: What It Costs and How to Get Started</h1>
+  <p class="article-dek">Free to start, simple to set up. Plans and prices, a five-step setup and five jobs to hand Claude first, with prompts you can copy.</p>
+</div>
+
+<div class="pdf-callout">
+  <div class="pdf-callout-icon" aria-hidden="true">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4L12 2z"/></svg>
+  </div>
+  <div class="pdf-callout-body">
+    <div class="pdf-callout-title">Get this guide as a PDF <span class="pdf-callout-badge">FREE</span></div>
+    <p class="pdf-callout-sub">Keep it open while you set up.</p>
+  </div>
+  <div class="pdf-callout-actions">
+    <button class="pdf-btn pdf-btn-download" onclick="window.print()">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
+      Download PDF
+    </button>
+    <button class="pdf-btn pdf-btn-share" onclick="shareArticle(this)">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.7l7.4-4.1M8.3 13.3l7.4 4.1"/></svg>
+      Share
+    </button>
+  </div>
+</div>
+
+<div class="article-body">
+
+  <div class="article-eyebrow">The Short Answer</div>
+  <h2>You can start for free in about 30 minutes</h2>
+  <p>Claude is an AI assistant from Anthropic. For a small business it does the jobs that eat your evenings: replying to customers, drafting posts and emails, tidying notes into step-by-step procedures, and making sense of a spreadsheet. You don't need to be technical, and you don't need to pay to try it.</p>
+  <p>This guide covers what it costs, a five-step setup that gets it working for your business, five jobs to hand it first (with prompts to copy) and the privacy settings to check before you paste in anything real. Plans, prices and settings were checked on December 2, 2026.</p>
+
+  <div class="article-eyebrow">Cost</div>
+  <h2>What Claude costs for a small business</h2>
+  <table class="compare-table">
+    <tr><th>Plan</th><th>Price</th><th>Good for</th></tr>
+    <tr><td>Free</td><td>$0</td><td>Trying it out. Limited usage, web search, file creation, memory, connectors and up to 5 Projects</td></tr>
+    <tr><td>Pro</td><td>$20/month, or $17/month billed annually</td><td>One person using it daily. Adds more usage, Claude Code and Research</td></tr>
+    <tr><td>Team Standard</td><td>$25/seat/month, or $20 billed annually</td><td>A team of 2 to 150 with central billing and admin controls</td></tr>
+    <tr><td>Team Premium</td><td>$125/seat/month, or $100 billed annually</td><td>Team members who use it heavily (5x the usage of a Standard seat)</td></tr>
+  </table>
+  <p class="checked-note">Prices exclude tax and can change. Check <a href="https://claude.com/pricing" target="_blank" rel="noopener">claude.com/pricing</a> before you buy.</p>
+  <p>Start on Free. Upgrade to Pro when you keep running into the usage limit, and move to Team when more than one person needs it. Not sure whether Claude is the right tool? See our <a href="/resources/claude-vs-chatgpt-for-small-business/">Claude vs ChatGPT comparison</a>.</p>
+
+  <div class="article-eyebrow">Setup</div>
+  <h2>Five steps to get Claude working for your business</h2>
+  <div class="step-list">
+    <div class="step-item"><div class="step-num">1</div><div class="step-content"><h3>Create your account</h3><p>Go to claude.ai and sign up. Use an email address your business controls, not a personal one.</p></div></div>
+    <div class="step-item"><div class="step-num">2</div><div class="step-content"><h3>Check your privacy settings</h3><p>On personal plans, your chats can be used to improve Claude unless you turn that off. Open Settings, then Privacy, and switch off "Help improve our AI models". Details are in the privacy section below.</p></div></div>
+    <div class="step-item"><div class="step-num">3</div><div class="step-content"><h3>Create a Project called "About my business"</h3><p>A Project is a workspace with its own chats, documents and instructions, so you stop re-explaining your business every time. Add your services, prices, tone of voice and a few examples of replies you like. Free accounts can have up to five.</p></div></div>
+    <div class="step-item"><div class="step-num">4</div><div class="step-content"><h3>Connect one app</h3><p>Connectors let Claude read from your other tools, such as Google Drive. Click the "+" button, hover over Connectors, choose Manage connectors and follow the prompts. Start with one and only connect what you need.</p></div></div>
+    <div class="step-item"><div class="step-num">5</div><div class="step-content"><h3>Give it three real jobs</h3><p>Pick three tasks from this week and run them inside your Project. Use the prompts below.</p></div></div>
+  </div>
+
+  <div class="article-eyebrow">First Jobs</div>
+  <h2>Five jobs to hand it first</h2>
+  <p>Paste these into a chat inside your "About my business" Project. Replace the brackets with your details. Always read the result before it goes out.</p>
+
+  <h3>1. Reply to a customer</h3>
+  <div class="copy-block">
+    <div class="copy-block-label">Prompt: customer reply</div>
+    <pre id="p1">A customer wrote this message: [paste it].
+
+Write a reply in our usual tone. Acknowledge their problem, say what we will do about it, and keep it under 120 words. If you need a detail from me first, ask one question instead of guessing.</pre>
+    <button class="copy-btn" onclick="copyBlock('p1', this)">Copy</button>
+  </div>
+
+  <h3>2. Plan a week of social posts</h3>
+  <div class="copy-block">
+    <div class="copy-block-label">Prompt: weekly content plan</div>
+    <pre id="p2">Plan five social media posts for next week for my [type of business]. Our customers are [who]. Include one post that answers a common customer question, one that shows our work and one that asks for a review. Write each caption, then suggest a photo or video to go with it.</pre>
+    <button class="copy-btn" onclick="copyBlock('p2', this)">Copy</button>
+  </div>
+
+  <h3>3. Turn messy notes into a procedure</h3>
+  <div class="copy-block">
+    <div class="copy-block-label">Prompt: notes to checklist</div>
+    <pre id="p3">Here are my rough notes on how we [do a task, for example onboard a new client]: [paste notes].
+
+Turn them into a numbered checklist a new team member could follow. Flag anything unclear and list the questions you would ask me to fill the gaps.</pre>
+    <button class="copy-btn" onclick="copyBlock('p3', this)">Copy</button>
+  </div>
+  <p>Want a ready-made structure for this one? Use our <a href="/resources/ai-sop-template/">AI SOP template</a>.</p>
+
+  <h3>4. Understand a spreadsheet</h3>
+  <div class="copy-block">
+    <div class="copy-block-label">Prompt: spreadsheet summary</div>
+    <pre id="p4">I have attached a spreadsheet of [sales, bookings, expenses]. Summarize it in plain English: what stands out, what changed month to month, and three questions I should ask about the numbers. Tell me if anything looks wrong or incomplete.</pre>
+    <button class="copy-btn" onclick="copyBlock('p4', this)">Copy</button>
+  </div>
+  <p>Remove customer names and payment details from the file before you upload it.</p>
+
+  <h3>5. Summarize a long document</h3>
+  <div class="copy-block">
+    <div class="copy-block-label">Prompt: document summary</div>
+    <pre id="p5">Summarize the attached document in plain English. List the key points, any dates or deadlines, and anything I should ask the other side to clarify.</pre>
+    <button class="copy-btn" onclick="copyBlock('p5', this)">Copy</button>
+  </div>
+  <div class="callout">
+    <p><strong>Not a substitute for advice.</strong> Claude can summarize a contract or a tax letter, but it can get things wrong. Check anything legal, financial or medical with a qualified professional before you act on it.</p>
+  </div>
+
+  <div class="article-eyebrow">Privacy</div>
+  <h2>What to check before you paste in real information</h2>
+  <ul class="checklist-simple">
+    <li><strong>Training:</strong> on Free and Pro, model training is opt-out. Turn it off under Settings, then Privacy. On Team and Enterprise plans, Anthropic's pricing page says there is no model training by default.</li>
+    <li><strong>Memory:</strong> Claude can remember details about you and your work across chats. It's on by default for personal plans. To review it, go to Settings, then Your Claude, and select Manage next to Your memory. You can delete entries, pause memory or turn it off for a single chat.</li>
+    <li><strong>Connectors:</strong> Claude inherits your permissions in the connected app, so it can only see what you can see. Disconnect apps you no longer use.</li>
+    <li><strong>Incognito chats:</strong> use them for anything sensitive. They aren't used to improve Claude.</li>
+    <li><strong>What never to paste:</strong> passwords, card or bank numbers, ID numbers and private customer details. Claude's memory is built not to save things like financial account numbers, but don't rely on that.</li>
+  </ul>
+  <p>Opting out stops future use of your chats. It doesn't remove data that was already used, and a thumbs up or down on a reply can let that conversation be used even if you opted out.</p>
+
+  <div class="article-eyebrow">Going Further</div>
+  <h2>When you outgrow the basics</h2>
+  <p>Once the basics feel easy, there are two bigger steps. Claude Code can automate reports and repetitive computer work, and it comes with Pro. We explain what it does in <a href="/resources/claude-code-automate-reports-spreadsheets/">automating reports and spreadsheets with Claude Code</a>. If you're unsure which Claude tool fits which job, read <a href="/resources/claude-chat-vs-cowork-vs-code/">Chat vs Cowork vs Code</a>. And to get better answers from any AI tool, use the <a href="/resources/business-ai-prompt-framework/">Business AI Prompt Framework</a>.</p>
+
+  <div class="final-line">Free account, one Project, one connected app, three real jobs. That's a working setup by lunchtime.</div>
+
+  <div class="article-eyebrow">Questions</div>
+  <h2>Common questions</h2>
+  <h3>Is Claude free for small business use?</h3>
+  <p>Yes, there is a free plan with limited usage that includes web search, file creation, memory, connectors and up to five Projects. Pro is $20 a month when you need more.</p>
+  <h3>How much does Claude cost for a team?</h3>
+  <p>Team Standard seats are listed at $25 per seat per month, or $20 on annual billing, for teams of 2 to 150. Premium seats with more usage are $125 monthly or $100 annually.</p>
+  <h3>Is my business data safe in Claude?</h3>
+  <p>On personal plans your chats can be used to improve Claude unless you opt out in Settings, then Privacy. Team and Enterprise plans have no model training by default. Either way, keep passwords, card numbers and private customer details out of your chats.</p>
+  <h3>What is a Claude Project?</h3>
+  <p>A workspace with its own chats, documents and instructions, so Claude already knows your business when you start a conversation. Free accounts can create up to five.</p>
+  <h3>Do I need to know how to code?</h3>
+  <p>No. You type requests in plain English, as in the prompts above. Claude Code is optional and for more advanced automation.</p>
+
+  <p class="checked-note">Plans, prices and settings checked on Anthropic's pricing and help pages on December 2, 2026. Claude changes often, so confirm details before you rely on them.</p>
+
+</div>
+
+<div class="article-cta">
+  <div class="article-cta-box">
+    <h2>Want more guides like this?</h2>
+    <p>Join our free list for practical AI guides, tools and strategies for small business owners, straight to your inbox.</p>
+    <a href="/#waitlist" class="btn-primary">Get free access ✦</a>
+  </div>
+</div>
+
+<div class="related">
+  <h2>More resources</h2>
+  <a href="/resources/claude-vs-chatgpt-for-small-business/">Claude vs ChatGPT for Small Business</a>
+  <a href="/resources/claude-chat-vs-cowork-vs-code/">Claude Chat vs Cowork vs Code: Which One Should You Actually Use?</a>
+  <a href="/resources/business-ai-prompt-framework/">The Business AI Prompt Framework</a>
+  <a href="/resources/">← Back to all resources</a>
+</div>
+
+<footer>
+  <div class="footer-logo">
+    <svg width="20" height="20" viewBox="0 0 100 100"><polygon points="50,10 60.6,39.4 90,50 60.6,60.6 50,90 39.4,60.6 10,50 39.4,39.4" fill="#D4A55A"/></svg>
+    <div>
+      <span class="footer-logo-text">AI for Small Businesses</span>
+      <span class="footer-logo-sub">by Banana Digital</span>
+    </div>
+  </div>
+  <div class="footer-links">
+    <a href="/#what">What we do</a>
+    <a href="/resources/">Resources</a>
+    <a href="https://bananadigital.co" target="_blank">Banana Digital</a>
+  </div>
+  <div class="footer-copy">© 2026 Banana Digital. All rights reserved.</div>
+</footer>
+
+<script>
+function shareArticle(btn) {
+  const shareData = { title: document.title, url: window.location.href };
+  if (navigator.share) { navigator.share(shareData).catch(() => {}); return; }
+  navigator.clipboard.writeText(window.location.href).then(() => {
+    const original = btn.innerHTML;
+    btn.textContent = 'Link copied ✓';
+    btn.classList.add('copied');
+    setTimeout(() => { btn.innerHTML = original; btn.classList.remove('copied'); }, 1800);
+  });
+}
+function copyBlock(id, btn) {
+  navigator.clipboard.writeText(document.getElementById(id).textContent).then(() => {
+    const original = btn.textContent;
+    btn.textContent = 'Copied ✓';
+    btn.classList.add('copied');
+    setTimeout(() => { btn.textContent = original; btn.classList.remove('copied'); }, 1800);
+  });
+}
+</script>
+
+</body></html>
