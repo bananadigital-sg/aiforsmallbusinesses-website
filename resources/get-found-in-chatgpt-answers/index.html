@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KTFH83CM3S"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KTFH83CM3S');</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Get Your Business Mentioned in ChatGPT Answers: A 5-Step Guide</title>
+<meta name="description" content="A practical 5-step guide for small business owners: claim your ChatGPT Business Hub listing, let OAI-SearchBot in, write one clear version of the truth, answer real customer questions and check how you show up.">
+<link rel="canonical" href="https://smallbizgrowth.ai/resources/get-found-in-chatgpt-answers/">
+<meta property="og:title" content="How to Get Your Business Mentioned in ChatGPT Answers">
+<meta property="og:description" content="A 5-step guide: claim your listing, let ChatGPT's crawler in, say what you do clearly, answer real questions and check how you show up.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to Get Your Business Mentioned in ChatGPT Answers: A 5-Step Guide", "description": "A practical 5-step guide for small business owners: claim your ChatGPT Business Hub listing, let OAI-SearchBot in, write one clear version of the truth, answer real customer questions and check how you show up.", "url": "https://smallbizgrowth.ai/resources/get-found-in-chatgpt-answers/", "datePublished": "2026-12-02", "author": {"@type": "Person", "name": "Hearty Dave"}, "publisher": {"@type": "Organization", "name": "Banana Digital"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "How to get your business mentioned in ChatGPT answers", "description": "A practical 5-step guide for small business owners: claim your ChatGPT Business Hub listing, let OAI-SearchBot in, write one clear version of the truth, answer real customer questions and check how you show up.", "step": [{"@type": "HowToStep", "name": "Claim your business in ChatGPT Business Hub", "text": "Sign in to ChatGPT on the web, open Business Hub, search for your business and verify with your business phone, email, website domain or Shopify store."}, {"@type": "HowToStep", "name": "Make sure ChatGPT can read your website", "text": "Allow OAI-SearchBot in robots.txt and confirm your host, CDN and firewall allow OpenAI's published IP ranges."}, {"@type": "HowToStep", "name": "Write one clear version of the truth", "text": "State your name, services, who you help, where you work and how to contact you, and keep it identical across your site and profiles."}, {"@type": "HowToStep", "name": "Answer the questions customers really ask", "text": "List the questions customers ask before buying and answer each properly with service pages, FAQs, comparisons, pricing explanations and case studies."}, {"@type": "HowToStep", "name": "Check how you show up", "text": "Ask ChatGPT your customers' questions several times, note what it says about you and fix the sources it relies on."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between OAI-SearchBot and GPTBot?", "acceptedAnswer": {"@type": "Answer", "text": "OAI-SearchBot finds pages that can appear in ChatGPT Search. GPTBot collects content that may be used to train OpenAI's models. You can allow one and block the other."}}, {"@type": "Question", "name": "Can I pay to appear in ChatGPT answers?", "acceptedAnswer": {"@type": "Answer", "text": "OpenAI states that advertising doesn't influence ChatGPT's independent answers."}}, {"@type": "Question", "name": "How long do robots.txt changes take?", "acceptedAnswer": {"@type": "Answer", "text": "OpenAI says it can take around 24 hours for its systems to adjust."}}, {"@type": "Question", "name": "Is this different from SEO?", "acceptedAnswer": {"@type": "Answer", "text": "Mostly it overlaps. The new parts are making sure OpenAI's crawler isn't blocked and claiming your listing."}}]}</script>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { font-family:'Manrope',sans-serif; background:#FDFAF4; color:#3A2C20; line-height:1.6; }
+
+:root {
+  --gold:    #D4A55A;
+  --amber:   #C4835A;
+  --dark:    #3A2C20;
+  --muted:   #9A8870;
+  --light:   #EED8A4;
+  --bg:      #FDFAF4;
+  --bg-alt:  #F0E8D4;
+  --surface: #FFFFFF;
+}
+
+nav {
+  position:fixed; top:0; left:0; right:0; z-index:100;
+  background:var(--dark);
+  border-bottom:1px solid rgba(212,165,90,0.25);
+  padding:0 32px; height:64px;
+  display:flex; align-items:center; justify-content:space-between;
+}
+.nav-logo { display:flex; align-items:center; gap:12px; text-decoration:none; }
+.nav-logo svg { filter:drop-shadow(0 0 8px rgba(212,165,90,0.45)); }
+.nav-logo-text { font-size:14px; font-weight:700; color:var(--bg); }
+.nav-logo-sub  { font-size:11px; color:rgba(253,250,244,0.55); display:block; line-height:1; margin-top:1px; }
+.nav-links { display:flex; align-items:center; gap:28px; }
+.nav-links a { font-size:13px; font-weight:600; color:var(--bg); text-decoration:none; transition:color 0.2s; }
+.nav-links a:hover { color:var(--gold); }
+.nav-links a.nav-cta {
+  padding:9px 22px; background:var(--gold); color:var(--dark);
+  border-radius:100px; font-size:13px; font-weight:700;
+  text-decoration:none; transition:background 0.2s;
+}
+.nav-links a.nav-cta:hover { background:var(--light); color:var(--dark); }
+@media(max-width:560px){
+  nav { padding:0 14px; }
+  .nav-logo { gap:8px; }
+  .nav-logo svg { width:24px; height:24px; }
+  .nav-logo-text { font-size:12px; line-height:1.2; display:block; }
+  .nav-logo-sub { display:none; }
+  .nav-links { gap:12px; }
+  .nav-links a { font-size:12px; }
+  .nav-links a.nav-cta { padding:8px 14px; font-size:12px; white-space:nowrap; }
+}
+
+.breadcrumb {
+  max-width:720px; margin:0 auto; padding:120px 24px 0;
+  font-size:12px; color:var(--muted);
+}
+.breadcrumb a { color:var(--muted); text-decoration:none; }
+.breadcrumb a:hover { color:var(--gold); }
+
+.article-header { max-width:720px; margin:0 auto; padding:24px 24px 40px; }
+.article-tags { display:flex; gap:8px; margin-bottom:16px; }
+.article-tag { font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--amber); }
+.article-tag.tool { color:var(--gold); }
+.article-header h1 {
+  font-size:clamp(28px,4.5vw,44px); font-weight:800; color:var(--dark);
+  line-height:1.15; letter-spacing:-0.5px; margin-bottom:16px;
+}
+.article-dek { font-size:17px; color:var(--muted); line-height:1.65; }
+
+.pdf-callout {
+  max-width:720px; margin:24px auto 0; padding:20px 24px;
+  background:var(--bg-alt); border:1px solid rgba(212,165,90,0.3); border-radius:16px;
+  display:flex; align-items:center; gap:18px; flex-wrap:wrap;
+}
+.pdf-callout-icon {
+  flex-shrink:0; width:40px; height:40px; border-radius:10px;
+  background:var(--gold); color:var(--surface);
+  display:flex; align-items:center; justify-content:center;
+}
+.pdf-callout-body { flex:1 1 240px; min-width:200px; }
+.pdf-callout-title { font-size:14px; font-weight:800; color:var(--dark); display:flex; align-items:center; gap:8px; margin-bottom:4px; }
+.pdf-callout-badge {
+  font-size:11px; font-weight:800; letter-spacing:0.5px; color:var(--surface);
+  background:var(--amber); padding:2px 8px; border-radius:100px;
+}
+.pdf-callout-sub { font-size:13px; color:var(--muted); margin:0; }
+.pdf-callout-actions { display:flex; gap:10px; flex-shrink:0; }
+.pdf-btn {
+  display:inline-flex; align-items:center; gap:7px; padding:10px 18px;
+  border-radius:100px; font-family:'Manrope',sans-serif; font-size:13px; font-weight:700;
+  cursor:pointer; border:none; transition:all 0.15s; white-space:nowrap;
+}
+.pdf-btn-download { background:var(--gold); color:var(--dark); }
+.pdf-btn-download:hover { background:#E8C070; }
+.pdf-btn-share { background:var(--surface); color:var(--dark); border:1.5px solid rgba(58,44,32,0.15); }
+.pdf-btn-share:hover { border-color:var(--gold); color:var(--amber); }
+.pdf-btn-share.copied { background:#7CB87C; color:#1a3a1a; border-color:transparent; }
+@media (max-width:520px) {
+  .pdf-callout { padding:18px; }
+  .pdf-callout-actions { width:100%; }
+  .pdf-btn { flex:1; justify-content:center; }
+}
+.print-footer { display:none; }
+
+@media print {
+  @page { size:A4; margin:18mm 18mm 24mm 18mm;
+    @bottom-left { content:'AI for Small Businesses  \00B7  smallbizgrowth.ai'; font-family:Manrope,sans-serif; font-size:9pt; font-weight:600; color:#9A8870; border-top:0.5pt solid #D9CFC0; vertical-align:middle; }
+    @bottom-right { content:'Page ' counter(page) '  \00B7  \00A9 2026 Banana Digital'; font-family:Manrope,sans-serif; font-size:9pt; color:#9A8870; border-top:0.5pt solid #D9CFC0; vertical-align:middle; }
+  }
+  nav, .breadcrumb, .pdf-callout, .article-cta, .related,
+  .copy-btn, footer { display:none !important; }
+  body { background:#fff; color:#2A1F16; }
+  a { color:inherit; text-decoration:none; }
+  .print-footer {
+    display:none !important; position:fixed; left:0; right:0; bottom:0;
+    background:#fff; padding:10px 0 0; margin:0;
+    border-top:1px solid rgba(154,136,112,0.35);
+  }
+  .print-footer-row { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  .print-footer-brand { display:flex; align-items:center; gap:8px; }
+  .print-footer-text { font-size:11px; font-weight:700; color:var(--muted); display:block; }
+  .print-footer-sub { font-size:11px; color:rgba(154,136,112,0.75); display:block; }
+  .print-footer-copy { font-size:11px; color:rgba(154,136,112,0.75); text-align:right; }
+  h2, h3, .article-eyebrow { break-after:avoid-page; page-break-after:avoid; }
+  .callout, .step-item, tr, .copy-block, .compare-table, .final-line, figure { break-inside:avoid-page; page-break-inside:avoid; }
+  .print-fresh-page { break-before:page; page-break-before:always; }
+  .article-body h2 { border-bottom:2px solid var(--gold); padding-bottom:8px; }
+  .step-num { background:var(--amber) !important; color:#fff !important; }
+  .callout { border:1px solid rgba(196,131,90,0.4) !important; background:#FBF3E3 !important; }
+  .copy-block { background:#fff !important; border:1px solid rgba(58,44,32,0.2) !important; }
+  .copy-block-label { color:var(--amber) !important; }
+  .copy-block pre { color:#2A1F16 !important; }
+  .compare-table th { background:var(--amber) !important; color:#fff !important; }
+  .compare-table td { background:#fff !important; }
+  .compare-table tr:nth-child(odd) td { background:#FBF3E3 !important; }
+}
+
+.article-body { max-width:720px; margin:0 auto; padding:0 24px 40px; }
+.article-body h2 { font-size:24px; font-weight:800; color:var(--dark); margin:44px 0 8px; letter-spacing:-0.3px; }
+.article-eyebrow { font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--gold); margin:44px 0 6px; }
+.article-eyebrow + h2 { margin-top:0; }
+.article-body h3 { font-size:17px; font-weight:700; color:var(--dark); margin:28px 0 10px; }
+.article-body p { font-size:15px; color:#4A3A2A; line-height:1.8; margin-bottom:16px; }
+.article-body ul, .article-body ol { margin:0 0 16px 22px; }
+.article-body li { font-size:15px; color:#4A3A2A; line-height:1.8; margin-bottom:8px; }
+.article-body a { color:var(--amber); font-weight:600; }
+
+.callout { background:var(--bg-alt); border:1px solid rgba(212,165,90,0.25); border-radius:12px; padding:20px 24px; margin:24px 0; }
+.callout p { margin-bottom:0; font-size:14px; }
+.callout p strong { color:var(--dark); }
+.callout p + p { margin-top:12px; }
+
+.compare-table { width:100%; border-collapse:collapse; margin:20px 0 8px; border-radius:12px; overflow:hidden; box-shadow:0 2px 10px rgba(58,44,32,0.06); }
+.compare-table th { background:var(--dark); color:var(--bg); font-size:12px; text-transform:uppercase; letter-spacing:1px; padding:12px 14px; text-align:left; }
+.compare-table td { padding:14px; font-size:14px; color:#4A3A2A; border-bottom:1px solid rgba(58,44,32,0.08); background:var(--surface); vertical-align:top; }
+.compare-table tr:nth-child(odd) td { background:var(--bg-alt); }
+.compare-table td:first-child { font-weight:700; color:var(--dark); }
+@media (max-width:600px) { .compare-table th, .compare-table td { padding:10px; font-size:13px; } }
+
+.copy-block { position:relative; background:var(--dark); border-radius:14px; padding:24px 24px 20px; margin:20px 0; }
+.copy-block-label { font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--gold); margin-bottom:12px; }
+.copy-block pre { white-space:pre-wrap; font-family:'Manrope',sans-serif; font-size:13.5px; line-height:1.75; color:rgba(253,250,244,0.9); }
+.copy-btn {
+  margin-top:16px; padding:9px 18px; background:var(--gold); color:var(--dark);
+  border:none; border-radius:100px; font-family:'Manrope',sans-serif;
+  font-size:12px; font-weight:800; cursor:pointer; transition:all 0.15s;
+}
+.copy-btn:hover { background:#E8C070; }
+.copy-btn.copied { background:#7CB87C; color:#1a3a1a; }
+
+.step-list { margin:24px 0; }
+.step-item { display:flex; gap:16px; margin-bottom:20px; align-items:flex-start; }
+.step-num {
+  flex-shrink:0; width:32px; height:32px; border-radius:50%; background:var(--dark); color:var(--bg);
+  display:flex; align-items:center; justify-content:center; font-size:13px; font-weight:800;
+}
+.step-content h3 { margin:0 0 4px; }
+.step-content p { margin-bottom:0; }
+
+.checklist-simple { list-style:none; margin:0 0 16px !important; }
+.checklist-simple li { display:flex; gap:10px; font-size:15px; color:#4A3A2A; margin-bottom:10px; }
+.checklist-simple li::before { content:'✓'; color:var(--gold); font-weight:800; flex-shrink:0; }
+
+.final-line { text-align:center; font-size:18px; font-weight:800; color:var(--dark); background:var(--light); border-radius:12px; padding:20px; margin:28px 0 0; }
+
+.hero-figure { max-width:1040px; margin:0 auto; padding:0 24px; }
+.hero-figure img { display:block; width:100%; height:auto; border-radius:18px; border:1px solid rgba(212,165,90,0.3); box-shadow:0 10px 36px rgba(58,44,32,0.14); }
+.hero-figure + .pdf-callout { margin-top:28px; }
+@media print { .hero-figure img { box-shadow:none; } }
+.article-figure { margin:24px 0; }
+.article-figure img { display:block; width:100%; height:auto; border-radius:14px; border:1px solid rgba(212,165,90,0.3); box-shadow:0 6px 24px rgba(58,44,32,0.10); }
+.article-figure figcaption { text-align:center; font-size:12px; color:var(--muted); margin-top:8px; }
+
+.checked-note { font-size:13px !important; color:var(--muted) !important; font-style:italic; margin-top:28px; }
+
+.article-cta { max-width:720px; margin:48px auto 0; padding:0 24px; }
+.article-cta-box { background:#2A1F16; border-radius:20px; padding:40px 32px; text-align:center; }
+.article-cta-box h2 { color:var(--bg); font-size:22px; font-weight:800; margin-bottom:10px; }
+.article-cta-box p { color:rgba(253,250,244,0.6); font-size:14px; margin-bottom:20px; }
+.btn-primary { padding:14px 32px; background:var(--gold); color:var(--dark); border-radius:100px; font-size:14px; font-weight:800; text-decoration:none; display:inline-block; transition:all 0.2s; }
+.btn-primary:hover { background:#E8C070; transform:translateY(-1px); }
+
+.related { max-width:720px; margin:56px auto 0; padding:32px 24px 0; border-top:1px solid rgba(58,44,32,0.1); }
+.related h2 { font-size:14px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:var(--muted); margin-bottom:16px; }
+.related a { display:block; font-size:15px; font-weight:700; color:var(--dark); text-decoration:none; margin-bottom:8px; }
+.related a:hover { color:var(--gold); }
+
+footer { background:var(--dark); padding:40px 24px; margin-top:64px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; }
+.footer-logo { display:flex; align-items:center; gap:10px; }
+.footer-logo-text { font-size:13px; font-weight:700; color:var(--bg); }
+.footer-logo-sub  { font-size:11px; color:rgba(253,250,244,0.4); display:block; margin-top:2px; }
+.footer-copy { font-size:11px; color:rgba(253,250,244,0.35); }
+.footer-links { display:flex; gap:20px; }
+.footer-links a { font-size:11px; color:rgba(253,250,244,0.45); text-decoration:none; transition:color 0.2s; }
+.footer-links a:hover { color:var(--gold); }
+</style>
+</head>
+<body>
+
+<div class="print-footer">
+  <div class="print-footer-row">
+    <div class="print-footer-brand">
+      <svg width="16" height="16" viewBox="0 0 100 100"><polygon points="50,10 60.6,39.4 90,50 60.6,60.6 50,90 39.4,60.6 10,50 39.4,39.4" fill="#C4835A"/></svg>
+      <div>
+        <span class="print-footer-text">AI for Small Businesses</span>
+        <span class="print-footer-sub">smallbizgrowth.ai/resources/get-found-in-chatgpt-answers/</span>
+      </div>
+    </div>
+    <span class="print-footer-copy">© 2026 Banana Digital</span>
+  </div>
+</div>
+
+<nav>
+  <a href="/" class="nav-logo">
+    <svg width="30" height="30" viewBox="0 0 100 100"><polygon points="50,10 60.6,39.4 90,50 60.6,60.6 50,90 39.4,60.6 10,50 39.4,39.4" fill="#D4A55A"/></svg>
+    <div>
+      <span class="nav-logo-text">AI for Small Businesses</span>
+      <span class="nav-logo-sub">by Banana Digital</span>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="/resources/">Resources</a>
+    <a href="https://link.bananadigital.co/widget/booking/UA18tOy6qNeAuB4NQ2tc" target="_blank" class="nav-cta">Book a Call</a>
+  </div>
+</nav>
+
+<div class="breadcrumb"><a href="/resources/">Resources</a> / Guide</div>
+
+<div class="article-header">
+  <div class="article-tags"><span class="article-tag">Guide</span><span class="article-tag tool">ChatGPT</span></div>
+  <h1>How to Get Your Business Mentioned in ChatGPT Answers</h1>
+  <p class="article-dek">You can't force or buy a recommendation. You can make your business easier to find, understand and trust. Here are five steps, with copy-and-paste text for each.</p>
+</div>
+
+<div class="pdf-callout">
+  <div class="pdf-callout-icon" aria-hidden="true">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4L12 2z"/></svg>
+  </div>
+  <div class="pdf-callout-body">
+    <div class="pdf-callout-title">Get this guide as a PDF <span class="pdf-callout-badge">FREE</span></div>
+    <p class="pdf-callout-sub">Keep it open while you work through the five steps.</p>
+  </div>
+  <div class="pdf-callout-actions">
+    <button class="pdf-btn pdf-btn-download" onclick="window.print()">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
+      Download PDF
+    </button>
+    <button class="pdf-btn pdf-btn-share" onclick="shareArticle(this)">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.7l7.4-4.1M8.3 13.3l7.4 4.1"/></svg>
+      Share
+    </button>
+  </div>
+</div>
+
+<div class="article-body">
+
+  <div class="article-eyebrow">The Short Version</div>
+  <h2>You can't force a mention. You can make it easy.</h2>
+  <p>Nobody can guarantee that ChatGPT will recommend your business. What you can do is make your business easy to find, easy to understand and easy to trust. That is what this guide walks through, in five steps you can finish in an afternoon.</p>
+  <p>This is sometimes called generative engine optimization (GEO). Ignore the acronym. It is mostly the same good habits that help in Google: clear information, useful content, a website that machines can read and proof from other people. The difference is that you are helping an AI answer one specific question, not just rank in a list.</p>
+
+  <div class="article-eyebrow">How It Works</div>
+  <h2>Where ChatGPT gets its information</h2>
+  <p>ChatGPT doesn't hold one directory of every business. Depending on the question, an answer can draw on:</p>
+  <ul>
+    <li>What the model learned in training</li>
+    <li>Current results from ChatGPT Search</li>
+    <li>Your website and other public pages</li>
+    <li>Listings, reviews, directories and media coverage</li>
+    <li>Details you submit through <a href="/resources/chatgpt-business-hub-guide/">ChatGPT Business Hub</a></li>
+    <li>Product data from merchants or third-party providers</li>
+  </ul>
+  <p>When ChatGPT searches the web, it typically rewrites the question into one or more targeted searches and may then run narrower follow-ups. Answers can include links to the sources used. OpenAI describes this in <a href="https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt" target="_blank" rel="noopener">its ChatGPT Search guidance</a>. So your job is to be a clear, relevant, credible source for the questions your customers ask.</p>
+
+  <div class="article-eyebrow">Your Checklist</div>
+  <h2>The five steps</h2>
+  <div class="step-list">
+    <div class="step-item"><div class="step-num">1</div><div class="step-content"><h3>Claim your business in Business Hub</h3><p>About 15 minutes. Follow our <a href="/resources/chatgpt-business-hub-guide/">Business Hub setup guide</a>.</p></div></div>
+    <div class="step-item"><div class="step-num">2</div><div class="step-content"><h3>Let ChatGPT's search crawler in</h3><p>Check robots.txt, your host and your firewall. Copy-and-paste rule below.</p></div></div>
+    <div class="step-item"><div class="step-num">3</div><div class="step-content"><h3>Write one clear version of the truth</h3><p>Use the facts sheet below, then make your site and profiles match it.</p></div></div>
+    <div class="step-item"><div class="step-num">4</div><div class="step-content"><h3>Answer real customer questions</h3><p>Use the prompt below to list them, then write a page for the best ones.</p></div></div>
+    <div class="step-item"><div class="step-num">5</div><div class="step-content"><h3>Check how you show up</h3><p>Ask ChatGPT your customers' questions and write down what it says.</p></div></div>
+  </div>
+
+  <div class="article-eyebrow">Step 1</div>
+  <h2>Claim your business in ChatGPT Business Hub</h2>
+  <p>Sign in to ChatGPT on the web, open Business Hub and search for your business. Depending on the listing you can verify with your business phone, business email, website domain or Shopify store. After approval you can update your website, description, category, logo, cover photo and delivery or return policies. Product details go in through a product feed.</p>
+  <div class="callout">
+    <p><strong>What this doesn't do.</strong> OpenAI states that claiming a profile doesn't change its visibility in ChatGPT, and a product feed doesn't guarantee your products are recommended. Treat it as one more trusted source of accurate details. See <a href="https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt" target="_blank" rel="noopener">OpenAI's setup article</a>.</p>
+  </div>
+
+  <div class="article-eyebrow">Step 2</div>
+  <h2>Make sure ChatGPT can read your website</h2>
+  <p>A great website is no use if the systems behind ChatGPT can't read it. OpenAI's search crawler is called <strong>OAI-SearchBot</strong>. Your robots.txt file, hosting provider, firewall or a security plugin may be blocking it without you knowing.</p>
+  <div class="copy-block">
+    <div class="copy-block-label">Add to your robots.txt</div>
+    <pre id="robots">User-agent: OAI-SearchBot
+Allow: /</pre>
+    <button class="copy-btn" onclick="copyBlock('robots', this)">Copy</button>
+  </div>
+  <p>OpenAI recommends allowing OAI-SearchBot and its <a href="https://openai.com/searchbot.json" target="_blank" rel="noopener">published IP ranges</a> if you want your pages eligible for ChatGPT Search. Robots.txt changes can take around 24 hours to be picked up, and access never guarantees inclusion. If you don't manage your site yourself, send your web developer the box below.</p>
+
+  <table class="compare-table">
+    <tr><th>Crawler</th><th>What it is for</th><th>Your choice</th></tr>
+    <tr><td>OAI-SearchBot</td><td>Finding pages to show in ChatGPT Search</td><td>Allow it if you want to be eligible to appear</td></tr>
+    <tr><td>GPTBot</td><td>Collecting content that may be used to train OpenAI's models</td><td>Your call. You can block it and still allow search</td></tr>
+  </table>
+
+  <div class="copy-block">
+    <div class="copy-block-label">Message to send your web developer</div>
+    <pre id="devmsg">Hi, can you check that OpenAI's search crawler (OAI-SearchBot) can access our website? Please make sure robots.txt allows it, and that our host, CDN and firewall allow requests from the IP ranges at https://openai.com/searchbot.json. Details are at https://developers.openai.com/api/docs/bots. Please tell me what you find and what you changed. Thanks!</pre>
+    <button class="copy-btn" onclick="copyBlock('devmsg', this)">Copy</button>
+  </div>
+
+  <div class="article-eyebrow">Step 3</div>
+  <h2>Write one clear version of the truth</h2>
+  <p>ChatGPT needs to understand exactly what you do. Fill in this sheet once, then make your homepage, About page, contact page, social profiles and directory listings all say the same thing.</p>
+  <div class="copy-block">
+    <div class="copy-block-label">Business facts sheet</div>
+    <pre id="facts">Business name:
+What we sell or provide:
+Who we help:
+Where we work (suburbs, cities, regions):
+How to contact us (phone, email, booking link):
+Opening hours:
+Our main services or products:
+What makes us different (one sentence):
+One-sentence description (use this everywhere):</pre>
+    <button class="copy-btn" onclick="copyBlock('facts', this)">Copy</button>
+  </div>
+  <p>Avoid lines like "We deliver innovative solutions that transform businesses." They could describe thousands of companies. Say who you help, what you do and where:</p>
+  <div class="callout">
+    <p><strong>Vague:</strong> We deliver innovative solutions that transform your business.</p>
+    <p><strong>Clear:</strong> We help independent salons in Australia turn new enquiries into booked appointments and first-time visitors into regular clients.</p>
+  </div>
+  <p>Check the small things too. A different phone number on Facebook than on your website makes a system less sure about you.</p>
+
+  <div class="article-eyebrow">Step 4</div>
+  <h2>Answer the questions customers really ask</h2>
+  <p>People don't ask ChatGPT for "the best website for SEO". They ask things like "Who installs solar panels in my area?" or "How much does a small-business accountant cost?" Your content should answer these before they buy. Skip the hundreds of thin, AI-written articles. A few honest, detailed pages beat them.</p>
+  <div class="copy-block">
+    <div class="copy-block-label">Prompt: find your customers' questions</div>
+    <pre id="qprompt">I run [type of business] in [location]. My customers are [who they are]. List 20 questions a customer might type into ChatGPT before choosing a business like mine. Group them as: choosing a provider, pricing, comparing options, and common problems. Write them the way a real person would ask, in full sentences.</pre>
+    <button class="copy-btn" onclick="copyBlock('qprompt', this)">Copy</button>
+  </div>
+  <p>Pick the five questions you hear most often. Answer each one properly with the format that fits:</p>
+  <ul class="checklist-simple">
+    <li>Detailed service pages</li>
+    <li>Frequently asked questions</li>
+    <li>Comparisons and buying guides</li>
+    <li>Pricing explanations</li>
+    <li>Case studies with specific results</li>
+    <li>Examples of your work</li>
+    <li>Pages that tackle common problems and objections</li>
+  </ul>
+  <p>Don't forget the proof that lives elsewhere. Reviews, directory listings and media coverage are among the sources ChatGPT can draw on, so ask happy customers for honest reviews and make sure the main directories for your industry list you correctly.</p>
+
+  <div class="article-eyebrow">Step 5</div>
+  <h2>Check how you show up today</h2>
+  <p>Before and after you make changes, ask ChatGPT the questions your customers would ask. Write down what it says about you, what it gets wrong and which businesses it names instead.</p>
+  <div class="copy-block">
+    <div class="copy-block-label">Prompt: test your visibility</div>
+    <pre id="tprompt">What is the best [type of business] in [location]? What should I check before choosing one?</pre>
+    <button class="copy-btn" onclick="copyBlock('tprompt', this)">Copy</button>
+  </div>
+  <p>Answers vary from one chat to the next, so ask each question a few times and look for patterns, not a single result. If it names you with wrong details, fix the source it relied on (use "View sources" in the response menu to see them).</p>
+
+  <div class="article-eyebrow">Be Realistic</div>
+  <h2>What to expect</h2>
+  <ul>
+    <li>OpenAI says claiming a profile and allowing its crawler don't guarantee visibility.</li>
+    <li>Be wary of anyone selling a guaranteed spot in ChatGPT.</li>
+    <li>None of this work is wasted. Clear details, useful content and genuine reviews help people and Google find you too.</li>
+  </ul>
+
+  <div class="final-line">Claim it, let it in, say it clearly, answer real questions, then check. Nobody can promise the mention, but you can earn it.</div>
+
+  <div class="article-eyebrow">Questions</div>
+  <h2>Common questions</h2>
+  <h3>What is the difference between OAI-SearchBot and GPTBot?</h3>
+  <p>OAI-SearchBot finds pages that can appear in ChatGPT Search. GPTBot collects content that may be used to train OpenAI's models. You can allow one and block the other.</p>
+  <h3>Can I pay to appear in ChatGPT answers?</h3>
+  <p>OpenAI states that advertising doesn't influence ChatGPT's independent answers.</p>
+  <h3>How long do robots.txt changes take?</h3>
+  <p>OpenAI says it can take around 24 hours for its systems to adjust.</p>
+  <h3>Is this different from SEO?</h3>
+  <p>Mostly it overlaps. The new parts are making sure OpenAI's crawler isn't blocked and claiming your listing.</p>
+
+  <p class="checked-note">Checked against OpenAI's help pages on December 2, 2026. ChatGPT features change often, so confirm details on OpenAI's pages before relying on them.</p>
+
+</div>
+
+<div class="article-cta">
+  <div class="article-cta-box">
+    <h2>Want more guides like this?</h2>
+    <p>Join our free list for practical AI guides, tools and strategies for small business owners, straight to your inbox.</p>
+    <a href="/#waitlist" class="btn-primary">Get free access ✦</a>
+  </div>
+</div>
+
+<div class="related">
+  <h2>More resources</h2>
+  <a href="/resources/chatgpt-business-hub-guide/">How to Get Your Business Listed in ChatGPT: The Business Hub Setup Guide</a>
+  <a href="/resources/business-ai-prompt-framework/">The Business AI Prompt Framework</a>
+  <a href="/resources/small-business-ai-toolkit/">The Small Business AI Toolkit</a>
+  <a href="/resources/">← Back to all resources</a>
+</div>
+
+<footer>
+  <div class="footer-logo">
+    <svg width="20" height="20" viewBox="0 0 100 100"><polygon points="50,10 60.6,39.4 90,50 60.6,60.6 50,90 39.4,60.6 10,50 39.4,39.4" fill="#D4A55A"/></svg>
+    <div>
+      <span class="footer-logo-text">AI for Small Businesses</span>
+      <span class="footer-logo-sub">by Banana Digital</span>
+    </div>
+  </div>
+  <div class="footer-links">
+    <a href="/#what">What we do</a>
+    <a href="/resources/">Resources</a>
+    <a href="https://bananadigital.co" target="_blank">Banana Digital</a>
+  </div>
+  <div class="footer-copy">© 2026 Banana Digital. All rights reserved.</div>
+</footer>
+
+<script>
+function shareArticle(btn) {
+  const shareData = { title: document.title, url: window.location.href };
+  if (navigator.share) { navigator.share(shareData).catch(() => {}); return; }
+  navigator.clipboard.writeText(window.location.href).then(() => {
+    const original = btn.innerHTML;
+    btn.textContent = 'Link copied ✓';
+    btn.classList.add('copied');
+    setTimeout(() => { btn.innerHTML = original; btn.classList.remove('copied'); }, 1800);
+  });
+}
+function copyBlock(id, btn) {
+  navigator.clipboard.writeText(document.getElementById(id).textContent).then(() => {
+    const original = btn.textContent;
+    btn.textContent = 'Copied ✓';
+    btn.classList.add('copied');
+    setTimeout(() => { btn.textContent = original; btn.classList.remove('copied'); }, 1800);
+  });
+}
+</script>
+
+</body></html>
